@@ -1,0 +1,19 @@
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
